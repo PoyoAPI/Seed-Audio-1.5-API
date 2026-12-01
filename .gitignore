@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+# Downloaded audio from the examples
+output/
+
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+.DS_Store
+Thumbs.db

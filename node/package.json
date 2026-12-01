@@ -1,0 +1,8 @@
+{
+  "name": "poyo-seed-audio-1-5-api-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  }
+}

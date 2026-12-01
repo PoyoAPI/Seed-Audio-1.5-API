@@ -1,0 +1,8 @@
+{
+  "model": "seed-audio-1.5",
+  "input": {
+    "prompt": "A warm, rainy evening inside a cozy Tokyo jazz cafe. Soft rain taps on the glass window, an espresso cup clinks gently on a saucer, and mellow lo-fi piano plays softly in the background. A calm young woman speaks warmly in English: \"Rainy nights are the best time to ship. One prompt, dialogue, rain, and jazz, all mixed in ten seconds.\" Keep the clip around 10 seconds.",
+    "output_format": "mp3",
+    "sample_rate": 44100
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model": "seed-audio-1.5-stem-separation",
+  "input": {
+    "audio_url": "https://storage.poyo.ai/models/seed-audio-1-5/examples/input-rain-bookshop-mix-4f3560ae6cfd.mp3",
+    "output_format": "mp3",
+    "sample_rate": 44100
+  }
+}

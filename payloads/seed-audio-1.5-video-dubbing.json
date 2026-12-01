@@ -1,0 +1,9 @@
+{
+  "model": "seed-audio-1.5-video-dubbing",
+  "input": {
+    "video_url": "https://storage.poyo.ai/models/seed-audio-1-5/examples/input-shell-presenter-1619916465d3.mp4",
+    "prompt": "Clear, confident male narrator speaking in English at a steady pace: \"Welcome back. Today we are testing a single API call that replaces every spoken line in sync with the video.\"",
+    "output_format": "mp3",
+    "sample_rate": 44100
+  }
+}

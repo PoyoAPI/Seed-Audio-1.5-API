@@ -1,0 +1,9 @@
+{
+  "model": "seed-audio-1.5-video-translation",
+  "input": {
+    "video_url": "https://storage.poyo.ai/models/seed-audio-1-5/examples/input-memory-scene-3450acdd2b13.mp4",
+    "target_language": "ja",
+    "dialogue_enhancement": "medium",
+    "output_format": "mp3"
+  }
+}
